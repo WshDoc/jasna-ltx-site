@@ -1,0 +1,5 @@
+
+1.安装node.js 22.20 以上版本  https://nodejs.org/en/download
+2.项目启动命令 
+npm install
+npx wrangler pages dev
